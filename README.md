@@ -72,7 +72,7 @@ The Chinese Wall Model implementation ensures:
 ## Author
 
 **Philimon Siwale**  
-Student ID: SIN_22103889  
+ 
 Course: IS390 - Security Models Assignment
 
 ## License
